@@ -28,6 +28,17 @@
                 app:text="XP"
                 app:text_color="@color/white"
                 app:text_size="8sp" />
+
+        <TextView
+                android:id="@+id/badge"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="bottom|end"
+                android:background="@drawable/bg_badge"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp"
+                android:textStyle="bold" />
     </FrameLayout>
 
     <TextView

@@ -115,6 +115,7 @@ public class HookManager {
             addInjector(new IAppOpsManagerProxy());
             addInjector(new INotificationManagerProxy());
             addInjector(new IAlarmManagerProxy());
+            addInjector(new top.niunaijun.blackbox.fake.service.IInputMethodManagerProxy());
             addInjector(new IAppWidgetManagerProxy());
             addInjector(new ContentServiceStub());
             addInjector(new IWindowManagerProxy());
